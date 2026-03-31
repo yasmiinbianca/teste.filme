@@ -1,0 +1,14 @@
+------------POST-----------
+http://127.0.0.1:5000/Filme
+---------------------------
+
+Body - raw - JSON
+
+{
+  "titulo": "O Poderoso Chefão",
+  "genero": "Drama",
+  "duracao": 175,
+  "ano de lancamento": 1972,
+  "diretor": "Francis Ford Coppola"
+}
+
